@@ -218,83 +218,19 @@ SCORING
 ==========================================================
 */
 
-function points(
-    name,
-    p2,
-    quantity,
-    season
-) {
-
-    let currentPoints = 0;
-
-
-    /*
-    ------------------------------------------
-    One game
-    ------------------------------------------
-    */
+function points(name, p2, quantity, season) {
 
     if (quantity === 1) {
-
-        if (name === "Ira D" && season === "season1") {
-            currentPoints = 3;
-        } else {
-            currentPoints = 4;
-        }
+        return 4;
     }
-
-
-    /*
-    ------------------------------------------
-    Two games
-    ------------------------------------------
-    */
 
     else if (quantity === 2) {
-
-        if (name === "Ira D" && season === "season1") {
-            currentPoints = 6;
-        } else {
-            currentPoints = 7;
-        }
+        return 7;
     }
-
-
-    /*
-    ------------------------------------------
-    Three or more games
-    ------------------------------------------
-    */
 
     else {
-
-        if (name === "Ira D" && season === "season1") {
-
-            currentPoints =
-                6 +
-                (2 * (quantity - 2));
-
-        } else {
-
-            currentPoints =
-                7 +
-                (2 * (quantity - 2));
-        }
+        return 7 + (2 * (quantity - 2));
     }
-
-
-    /*
-    ------------------------------------------
-    Bonus for playing with Ira D
-    ------------------------------------------
-    */
-
-    if (p2 === "Ira D") {
-
-        currentPoints += quantity;
-    }
-
-    return currentPoints;
 }
 
 

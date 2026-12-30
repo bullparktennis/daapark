@@ -5,15 +5,15 @@ GOOGLE SHEET URLs
 */
 
 const csvUrl_Players =
-    `https://docs.google.com/spreadsheets/d/e/2PACX-1vToJtMrATeURFrmUsPEcjPS1jb3tlqQP5WsQ0KygzE1VuwRg5Z3vsMMbgiHQBzNHhZzYlNpza2iPjKL/pub?output=csv`;
+    `https://docs.google.com/spreadsheets/d/e/2PACX-1vQtlkRnYh-IzOYXpquvGriwSVUdOTExXXxsRcEBiwpxBhhJV6ukQ4P6jN5_JIo861CMNr_uvYu5KkWP/pub?output=csv`;
 
 const csvUrl_Games_season1 =
-    `https://docs.google.com/spreadsheets/d/e/2PACX-1vQrbbLSevXn0VUn6LTXuIQxf3J3cHxCaIpTPMCU7l9RQ9IlMgULTEdwJv_xAdSgCrD4mM1MdRfYcNcy/pub?output=csv`;
+    `https://docs.google.com/spreadsheets/d/e/2PACX-1vS5ff0-JIUp-DE38kPHksF6A3kLHTpnDJ7B6SNuKyHLurQVTvw_5UV7n3uvqN56UNpGsjazBSrAFeWq/pub?output=csv`;
 
 const csvUrl_Games_season2 =
-    `https://docs.google.com/spreadsheets/d/e/2PACX-1vSj5qzVIfL8BxZ38_7W0jgqYgG2QfJNApGULaOdjwrQd0mVTQgMseQxwKdwhq-77TLLmiWhUSxtaMpZ/pub?output=csv`;
+    `https://docs.google.com/spreadsheets/d/e/2PACX-1vQlivji6_vPrnJNcCHFcMIYZ2U_ztdfN2s32K52v084M6lz8ik7DM1GlnyhPmJXEqelvc3Z_SUFaHBj/pub?output=csv`;
 
-const csvUrl_PlayerSignUps = `https://docs.google.com/spreadsheets/d/e/2PACX-1vSZrGqO9n6R2LE20xy35qb3OQWI-95SzPQBS4CDnUi_vgM0m8B47YnRs7vRpLPeZdG0aPeG7-7hc4a3/pub?output=csv`;
+const csvUrl_PlayerSignUps = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRj8dNtg3t8X0CmCxsdkE4JPL5anGqb60vaNexF238_3vbzMzRpPOS5fsU0mCJvanScrYmqNFhrOCrk/pub?output=csv`;
 /*
 ==========================================================
 GLOBAL PLAYER DATA

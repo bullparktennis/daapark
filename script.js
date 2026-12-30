@@ -993,10 +993,10 @@ function getData(
     );
 
 
-    renderRankings(
-        ranking_season2,
-        "season2"
-    );
+    // renderRankings(
+    //     ranking_season2,
+    //     "season2"
+    // );
 
 
     renderRankings(

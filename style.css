@@ -1,16 +1,15 @@
-
 /* =========================
    GLOBAL STYLES
    ========================= */
 
 :root {
-    --tennis-green: #176b45;
-    --tennis-green-dark: #104b32;
-    --tennis-lime: #d7f36a;
-    --page-bg: #f4f7f4;
-    --card-border: #e3e9e4;
-    --text-main: #203329;
-    --text-muted: #728077;
+    --tennis-blue: #2563a6;
+    --tennis-blue-dark: #173b67;
+    --tennis-light-blue: #dbeafe;
+    --page-bg: #f3f7fc;
+    --card-border: #dce5f0;
+    --text-main: #1e3048;
+    --text-muted: #718096;
 }
 
 body {
@@ -33,10 +32,10 @@ h1, h2, h3 {
     color: white;
     background: linear-gradient(
         120deg,
-        var(--tennis-green-dark),
-        var(--tennis-green)
+        var(--tennis-blue-dark),
+        var(--tennis-blue)
     );
-    border-bottom: 4px solid var(--tennis-lime);
+    border-bottom: 4px solid var(--tennis-light-blue);
 }
 
 .site-header h1 {
@@ -46,7 +45,7 @@ h1, h2, h3 {
 }
 
 .header-subtitle {
-    color: #d4e8dc;
+    color: #d6e7fa;
     font-size: 0.95rem;
 }
 
@@ -77,7 +76,7 @@ h1, h2, h3 {
 .ranking-nav .nav-link {
     flex-shrink: 0;
     padding: 12px 17px;
-    color: #617168;
+    color: #61748a;
     font-size: 0.92rem;
     font-weight: 600;
     white-space: nowrap;
@@ -87,12 +86,12 @@ h1, h2, h3 {
 }
 
 .ranking-nav .nav-link:hover {
-    color: var(--tennis-green);
-    background: #e8f0e9;
+    color: var(--tennis-blue);
+    background: #e8f0fa;
 }
 
 .ranking-nav .nav-link.active {
-    color: var(--tennis-green);
+    color: var(--tennis-blue);
     background: white;
     border-color: var(--card-border);
     border-bottom-color: white;
@@ -114,7 +113,7 @@ h1, h2, h3 {
 .section-label {
     display: inline-block;
     margin-bottom: 8px;
-    color: var(--tennis-green);
+    color: var(--tennis-blue);
     font-size: 0.72rem;
     font-weight: 800;
     letter-spacing: 1.5px;
@@ -142,7 +141,7 @@ h1, h2, h3 {
     background: white;
     border: 1px solid var(--card-border);
     border-radius: 16px;
-    box-shadow: 0 4px 16px rgba(24, 55, 37, 0.045);
+    box-shadow: 0 4px 16px rgba(30, 58, 95, 0.045);
 }
 
 .ranking-card .card-header,
@@ -178,8 +177,8 @@ h1, h2, h3 {
     padding: 14px 12px;
     margin-bottom: 8px;
     color: var(--text-main);
-    background: #f7f9f7;
-    border: 1px solid #edf1ed;
+    background: #f7f9fc;
+    border: 1px solid #e8eef6;
     border-radius: 10px;
     transition: background 0.2s, transform 0.2s;
 }
@@ -189,7 +188,7 @@ h1, h2, h3 {
 }
 
 .ranking-list li:hover {
-    background: #edf5ee;
+    background: #edf4fc;
     transform: translateY(-1px);
 }
 
@@ -198,7 +197,7 @@ h1, h2, h3 {
 .ranking-list li a,
 .ranking-list > button,
 .ranking-list > a {
-    color: var(--tennis-green);
+    color: var(--tennis-blue);
     font-weight: 600;
 }
 
@@ -209,7 +208,7 @@ h1, h2, h3 {
 
 .ranking-list button:hover,
 .ranking-list a:hover {
-    color: var(--tennis-green-dark);
+    color: var(--tennis-blue-dark);
 }
 
 /* =========================
@@ -231,7 +230,7 @@ h1, h2, h3 {
     width: 58px;
     height: 58px;
     margin-bottom: 16px;
-    background: #eaf4ec;
+    background: #e8f1fc;
     border-radius: 18px;
     font-size: 1.6rem;
 }
@@ -273,7 +272,7 @@ h1, h2, h3 {
 
 .site-footer {
     margin-top: 48px;
-    color: #718077;
+    color: #718096;
     background: white;
     border-top: 1px solid var(--card-border);
     font-size: 0.85rem;
@@ -316,23 +315,22 @@ h1, h2, h3 {
     padding: 24px 28px;
 }
 
-
 /* =========================
    PLAYER HIGHLIGHTING
    ========================= */
 
 /* The player you clicked */
 .ranking-list a.playerSelected {
-    background-color: #176b45;
+    background-color: #2563a6;
     color: white !important;
     border-radius: 6px;
     padding: 5px 8px;
-    outline: 2px solid #104b32;
+    outline: 2px solid #173b67;
 }
 
 /* Players who played singles against the selected player */
 .ranking-list a.p2Singles {
-    background-color: #dceafe;
+    background-color: #dbeafe;
     color: #174ea6 !important;
     border-radius: 6px;
     padding: 5px 8px;
@@ -341,16 +339,16 @@ h1, h2, h3 {
 
 /* Players who played doubles with the selected player */
 .ranking-list a.p2Doubles {
-    background-color: #d9f3df;
-    color: #176b45 !important;
+    background-color: #c7e0fa;
+    color: #174b7c !important;
     border-radius: 6px;
     padding: 5px 8px;
-    outline: 1px solid #8dc99c;
+    outline: 1px solid #8bb9e5;
 }
 
 /* Keep highlighting visible when hovering */
 .ranking-list a.playerSelected:hover {
-    background-color: #104b32;
+    background-color: #173b67;
     color: white !important;
 }
 
@@ -359,5 +357,5 @@ h1, h2, h3 {
 }
 
 .ranking-list a.p2Doubles:hover {
-    background-color: #c1e9cb;
+    background-color: #afd3f5;
 }

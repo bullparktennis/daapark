@@ -13,8 +13,7 @@ const csvUrl_Games_season1 =
 const csvUrl_Games_season2 =
     `https://docs.google.com/spreadsheets/d/e/2PACX-1vQlivji6_vPrnJNcCHFcMIYZ2U_ztdfN2s32K52v084M6lz8ik7DM1GlnyhPmJXEqelvc3Z_SUFaHBj/pub?output=csv`;
 
-const csvUrl_PlayerSignUps = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRj8dNtg3t8X0CmCxsdkE4JPL5anGqb60vaNexF238_3vbzMzRpPOS5fsU0mCJvanScrYmqNFhrOCrk/pub?output=csv`;
-/*
+const csvUrl_PlayerSignUps = `https://docs.google.com/spreadsheets/d/e/2PACX-1vRj8dNtg3t8X0CmCxsdkE4JPL5anGqb60vaNexF238_3vbzMzRpPOS5fsU0mCJvanScrYmqNFhrOCrk/pub?output=csv`;/*
 ==========================================================
 GLOBAL PLAYER DATA
 ==========================================================

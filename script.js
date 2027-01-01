@@ -1293,7 +1293,7 @@ function renderSignUpList(csvText) {
         const li = document.createElement("li");
         li.textContent = playerName;
 
-        if (index < 20) {
+        if (index < 8) {
             signUpElement.appendChild(li);
         } else {
             backupQueue.appendChild(li);
